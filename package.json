@@ -1,0 +1,12 @@
+{
+  "name": "synthetic-helmet-header-policy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 policy.test.mjs"
+  },
+  "dependencies": {
+    "helmet": "8.3.0"
+  }
+}
